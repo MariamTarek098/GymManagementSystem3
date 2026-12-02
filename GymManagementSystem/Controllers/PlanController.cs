@@ -93,6 +93,8 @@ namespace GymManagementSystem.Controllers
                 TempData["ErrorMessage"] = "Failed to change activity ";
 
             return RedirectToAction(nameof(Index));
+
+            //test
         }
 
     }
